@@ -1,0 +1,2 @@
+﻿response_kind,lambda,include_trend,explained_deviance,McFadden,McFadden_adjusted,effective_df_total,AIC,AICc,GCV,UBRE
+log1p-Gaussian,15.0,False,0.5606161627815607,-1.769927883436993,2.7458957845387886,26.129845237578092,-3794.587792366892,-3794.264342760175,0.02643105194889543,

@@ -1,0 +1,4 @@
+﻿lag,lb_stat,lb_pvalue,AR1_residual_correlation,bootstrap_block_length,interval_method
+6,10893.691257163306,0.0,0.78693107763945,12,moving-block residual bootstrap
+12,15628.962833323145,0.0,0.78693107763945,12,moving-block residual bootstrap
+24,17994.86454437963,0.0,0.78693107763945,12,moving-block residual bootstrap

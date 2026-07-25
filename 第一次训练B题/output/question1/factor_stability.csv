@@ -1,0 +1,8 @@
+﻿factor,factor_selection_frequency,best_feature_selection_frequency,factor_score
+C/W WELL LEVEL,0.5,0.5,0.25
+FILT. NTU,1.0,1.0,1.0
+R/W CLR,0.75,0.75,0.5625
+R/W FLOW,0.5,0.5,0.25
+R/W NTU,0.5,0.5,0.25
+RIVER LEVEL,0.5,0.5,0.25
+T/W FLOW,1.0,1.0,1.0

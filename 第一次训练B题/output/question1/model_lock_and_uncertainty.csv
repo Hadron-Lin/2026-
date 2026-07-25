@@ -1,0 +1,2 @@
+﻿selected_predictive_model,GAM_response_specification,GAM_lambda,GAM_include_trend,GAM_AR1_residual_correlation,minimum_Ljung_Box_p,interval_method,bootstrap_block_length,formal_training_start,formal_training_end,external_test_month,target_lags_used
+LightGBM,log1p-Gaussian,15.0,False,0.78693107763945,0.0,moving-block residual bootstrap,12,2025-01,2026-01,2026-03,False

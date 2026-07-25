@@ -1,0 +1,286 @@
+﻿month,field,n,observed,coverage,unique,min,max,missing_pattern
+2025-01,RIVER LEVEL,372,370,0.9946236559139785,232,3.59,10.83,essentially_complete
+2025-01,R/W FLOW,372,372,1.0,54,41.0,50.8,essentially_complete
+2025-01,R/W NTU,372,372,1.0,79,14.0,150.0,essentially_complete
+2025-01,R/W CLR,372,372,1.0,167,160.0,1600.0,essentially_complete
+2025-01,R/W PH,372,372,1.0,3,7.0,7.3,essentially_complete
+2025-01,FILT. NTU,372,372,1.0,33,0.02,1.5,essentially_complete
+2025-01,C/W WELL LEVEL,372,372,1.0,54,2.76,3.83,essentially_complete
+2025-01,PH,372,372,1.0,4,7.0,7.4,essentially_complete
+2025-01,NTU,372,372,1.0,38,0.1,3.07,essentially_complete
+2025-01,CLR,372,371,0.9973118279569892,1,5.0,5.0,essentially_complete
+2025-01,CL2,372,372,1.0,9,1.1,1.9,essentially_complete
+2025-01,F/RIDE,372,0,0.0,0,,,structural_absence
+2025-01,ALUM,372,372,1.0,4,0.04,0.07,essentially_complete
+2025-01,T/W FLOW,372,372,1.0,44,38.6,47.8,essentially_complete
+2025-01,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-01,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-01,R/W PUMP DUTY,372,372,1.0,2,1.0,2.0,essentially_complete
+2025-01,T/W PUMP DUTY,372,368,0.989247311827957,5,,,essentially_complete
+2025-01,REMARKS,372,50,0.13440860215053763,42,,,high_missing_or_partial_collection
+2025-02,RIVER LEVEL,336,334,0.9940476190476191,215,3.76,10.26,essentially_complete
+2025-02,R/W FLOW,336,334,0.9940476190476191,50,42.0,48.6,essentially_complete
+2025-02,R/W NTU,336,336,1.0,60,7.0,112.0,essentially_complete
+2025-02,R/W CLR,336,336,1.0,131,88.0,1096.0,essentially_complete
+2025-02,R/W PH,336,336,1.0,1,7.0,7.0,essentially_complete
+2025-02,FILT. NTU,336,336,1.0,34,0.03,1.1,essentially_complete
+2025-02,C/W WELL LEVEL,336,336,1.0,52,2.56,3.89,essentially_complete
+2025-02,PH,336,336,1.0,1,7.3,7.3,essentially_complete
+2025-02,NTU,336,336,1.0,61,0.09,5.0,essentially_complete
+2025-02,CLR,336,335,0.9970238095238095,8,0.0,5.0,essentially_complete
+2025-02,CL2,336,335,0.9970238095238095,7,1.2,1.8,essentially_complete
+2025-02,F/RIDE,336,0,0.0,0,,,structural_absence
+2025-02,ALUM,336,335,0.9970238095238095,2,0.05,0.06,essentially_complete
+2025-02,T/W FLOW,336,335,0.9970238095238095,35,40.6,46.1,essentially_complete
+2025-02,18ML LEVEL,336,0,0.0,0,,,structural_absence
+2025-02,18ML FLOW,336,0,0.0,0,,,structural_absence
+2025-02,R/W PUMP DUTY,336,336,1.0,2,1.0,2.0,essentially_complete
+2025-02,T/W PUMP DUTY,336,335,0.9970238095238095,4,,,essentially_complete
+2025-02,REMARKS,336,53,0.15773809523809523,44,,,high_missing_or_partial_collection
+2025-03,RIVER LEVEL,372,371,0.9973118279569892,240,4.06,8.75,essentially_complete
+2025-03,R/W FLOW,372,372,1.0,56,44.1,50.6,essentially_complete
+2025-03,R/W NTU,372,372,1.0,74,20.0,173.0,essentially_complete
+2025-03,R/W CLR,372,372,1.0,168,192.0,1500.0,essentially_complete
+2025-03,R/W PH,372,372,1.0,2,7.0,7.1,essentially_complete
+2025-03,FILT. NTU,372,372,1.0,72,0.03,1.96,essentially_complete
+2025-03,C/W WELL LEVEL,372,372,1.0,75,2.57,3.85,essentially_complete
+2025-03,PH,372,372,1.0,2,7.2,7.3,essentially_complete
+2025-03,NTU,372,372,1.0,58,0.08,1.89,essentially_complete
+2025-03,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2025-03,CL2,372,372,1.0,5,1.4,1.8,essentially_complete
+2025-03,F/RIDE,372,0,0.0,0,,,structural_absence
+2025-03,ALUM,372,372,1.0,2,0.05,0.06,essentially_complete
+2025-03,T/W FLOW,372,369,0.9919354838709677,42,39.4,45.4,essentially_complete
+2025-03,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-03,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-03,R/W PUMP DUTY,372,366,0.9838709677419355,2,1.0,2.0,essentially_complete
+2025-03,T/W PUMP DUTY,372,372,1.0,5,,,essentially_complete
+2025-03,REMARKS,372,59,0.1586021505376344,50,,,high_missing_or_partial_collection
+2025-04,RIVER LEVEL,360,356,0.9888888888888889,210,5.07,8.93,essentially_complete
+2025-04,R/W FLOW,360,360,1.0,44,4.7,52.4,essentially_complete
+2025-04,R/W NTU,360,360,1.0,94,23.0,237.0,essentially_complete
+2025-04,R/W CLR,360,360,1.0,197,216.0,2110.0,essentially_complete
+2025-04,R/W PH,360,192,0.5333333333333333,1,7.0,7.0,sporadic_missing
+2025-04,FILT. NTU,360,360,1.0,68,0.04,5.1,essentially_complete
+2025-04,C/W WELL LEVEL,360,359,0.9972222222222222,79,2.69,3.86,essentially_complete
+2025-04,PH,360,192,0.5333333333333333,1,7.3,7.3,sporadic_missing
+2025-04,NTU,360,360,1.0,71,0.1,11.9,essentially_complete
+2025-04,CLR,360,360,1.0,2,3.0,5.0,essentially_complete
+2025-04,CL2,360,192,0.5333333333333333,4,1.4,1.7,sporadic_missing
+2025-04,F/RIDE,360,0,0.0,0,,,structural_absence
+2025-04,ALUM,360,192,0.5333333333333333,2,0.05,0.06,sporadic_missing
+2025-04,T/W FLOW,360,360,1.0,28,41.2,44.4,essentially_complete
+2025-04,18ML LEVEL,360,0,0.0,0,,,structural_absence
+2025-04,18ML FLOW,360,0,0.0,0,,,structural_absence
+2025-04,R/W PUMP DUTY,360,192,0.5333333333333333,2,1.0,2.0,sporadic_missing
+2025-04,T/W PUMP DUTY,360,192,0.5333333333333333,5,,,sporadic_missing
+2025-04,REMARKS,360,31,0.08611111111111111,28,,,high_missing_or_partial_collection
+2025-05,RIVER LEVEL,372,371,0.9973118279569892,181,3.13,7.59,essentially_complete
+2025-05,R/W FLOW,372,372,1.0,53,44.2,52.4,essentially_complete
+2025-05,R/W NTU,372,372,1.0,82,9.0,218.0,essentially_complete
+2025-05,R/W CLR,372,372,1.0,176,136.0,1110.0,essentially_complete
+2025-05,R/W PH,372,0,0.0,0,,,structural_absence
+2025-05,FILT. NTU,372,372,1.0,12,0.03,0.68,essentially_complete
+2025-05,C/W WELL LEVEL,372,372,1.0,67,2.91,3.84,essentially_complete
+2025-05,PH,372,0,0.0,0,,,structural_absence
+2025-05,NTU,372,372,1.0,48,0.14,0.87,essentially_complete
+2025-05,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2025-05,CL2,372,0,0.0,0,,,structural_absence
+2025-05,F/RIDE,372,0,0.0,0,,,structural_absence
+2025-05,ALUM,372,0,0.0,0,,,structural_absence
+2025-05,T/W FLOW,372,372,1.0,35,42.2,50.5,essentially_complete
+2025-05,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-05,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-05,R/W PUMP DUTY,372,0,0.0,0,,,structural_absence
+2025-05,T/W PUMP DUTY,372,0,0.0,0,,,structural_absence
+2025-05,REMARKS,372,1,0.002688172043010753,1,,,high_missing_or_partial_collection
+2025-06,RIVER LEVEL,360,360,1.0,111,3.22,5.6,essentially_complete
+2025-06,R/W FLOW,360,359,0.9972222222222222,43,46.0,53.5,essentially_complete
+2025-06,R/W NTU,360,360,1.0,41,8.0,182.0,essentially_complete
+2025-06,R/W CLR,360,360,1.0,122,20.0,820.0,essentially_complete
+2025-06,R/W PH,360,0,0.0,0,,,structural_absence
+2025-06,FILT. NTU,360,360,1.0,7,0.03,0.09,essentially_complete
+2025-06,C/W WELL LEVEL,360,360,1.0,55,2.94,3.88,essentially_complete
+2025-06,PH,360,0,0.0,0,,,structural_absence
+2025-06,NTU,360,360,1.0,33,0.15,0.51,essentially_complete
+2025-06,CLR,360,360,1.0,1,5.0,5.0,essentially_complete
+2025-06,CL2,360,0,0.0,0,,,structural_absence
+2025-06,F/RIDE,360,0,0.0,0,,,structural_absence
+2025-06,ALUM,360,0,0.0,0,,,structural_absence
+2025-06,T/W FLOW,360,360,1.0,32,42.6,45.9,essentially_complete
+2025-06,18ML LEVEL,360,0,0.0,0,,,structural_absence
+2025-06,18ML FLOW,360,0,0.0,0,,,structural_absence
+2025-06,R/W PUMP DUTY,360,0,0.0,0,,,structural_absence
+2025-06,T/W PUMP DUTY,360,0,0.0,0,,,structural_absence
+2025-06,REMARKS,360,1,0.002777777777777778,1,,,high_missing_or_partial_collection
+2025-07,RIVER LEVEL,372,320,0.8602150537634409,124,3.05,5.17,sporadic_missing
+2025-07,R/W FLOW,372,372,1.0,50,44.6,54.3,essentially_complete
+2025-07,R/W NTU,372,372,1.0,58,7.0,200.0,essentially_complete
+2025-07,R/W CLR,372,372,1.0,123,11.0,1008.0,essentially_complete
+2025-07,R/W PH,372,0,0.0,0,,,structural_absence
+2025-07,FILT. NTU,372,372,1.0,18,0.03,0.46,essentially_complete
+2025-07,C/W WELL LEVEL,372,372,1.0,48,3.22,3.87,essentially_complete
+2025-07,PH,372,0,0.0,0,,,structural_absence
+2025-07,NTU,372,372,1.0,34,0.44,0.92,essentially_complete
+2025-07,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2025-07,CL2,372,0,0.0,0,,,structural_absence
+2025-07,F/RIDE,372,0,0.0,0,,,structural_absence
+2025-07,ALUM,372,0,0.0,0,,,structural_absence
+2025-07,T/W FLOW,372,372,1.0,35,44.2,48.4,essentially_complete
+2025-07,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-07,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-07,R/W PUMP DUTY,372,0,0.0,0,,,structural_absence
+2025-07,T/W PUMP DUTY,372,0,0.0,0,,,structural_absence
+2025-07,REMARKS,372,1,0.002688172043010753,1,,,high_missing_or_partial_collection
+2025-08,RIVER LEVEL,372,276,0.7419354838709677,115,2.93,9.81,sporadic_missing
+2025-08,R/W FLOW,372,372,1.0,80,33.0,59.0,essentially_complete
+2025-08,R/W NTU,372,372,1.0,50,6.0,79.0,essentially_complete
+2025-08,R/W CLR,372,372,1.0,130,94.0,750.0,essentially_complete
+2025-08,R/W PH,372,0,0.0,0,,,structural_absence
+2025-08,FILT. NTU,372,372,1.0,50,0.04,4.16,essentially_complete
+2025-08,C/W WELL LEVEL,372,372,1.0,89,1.86,3.98,essentially_complete
+2025-08,PH,372,0,0.0,0,,,structural_absence
+2025-08,NTU,372,367,0.9865591397849462,55,0.17,4.53,essentially_complete
+2025-08,CLR,372,372,1.0,2,4.0,5.0,essentially_complete
+2025-08,CL2,372,0,0.0,0,,,structural_absence
+2025-08,F/RIDE,372,0,0.0,0,,,structural_absence
+2025-08,ALUM,372,0,0.0,0,,,structural_absence
+2025-08,T/W FLOW,372,372,1.0,72,31.3,52.4,essentially_complete
+2025-08,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-08,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-08,R/W PUMP DUTY,372,0,0.0,0,,,structural_absence
+2025-08,T/W PUMP DUTY,372,0,0.0,0,,,structural_absence
+2025-08,REMARKS,372,1,0.002688172043010753,1,,,high_missing_or_partial_collection
+2025-09,RIVER LEVEL,360,305,0.8472222222222222,180,2.6,7.77,sporadic_missing
+2025-09,R/W FLOW,360,356,0.9888888888888889,75,24.2,58.5,essentially_complete
+2025-09,R/W NTU,360,359,0.9972222222222222,75,2.0,307.0,essentially_complete
+2025-09,R/W CLR,360,359,0.9972222222222222,156,81.0,3800.0,essentially_complete
+2025-09,R/W PH,360,360,1.0,1,7.0,7.0,essentially_complete
+2025-09,FILT. NTU,360,360,1.0,112,0.04,9.8,essentially_complete
+2025-09,C/W WELL LEVEL,360,360,1.0,67,2.33,3.94,essentially_complete
+2025-09,PH,360,360,1.0,3,7.0,7.3,essentially_complete
+2025-09,NTU,360,360,1.0,101,0.23,9.23,essentially_complete
+2025-09,CLR,360,360,1.0,2,4.0,5.0,essentially_complete
+2025-09,CL2,360,360,1.0,16,1.0,2.8,essentially_complete
+2025-09,F/RIDE,360,0,0.0,0,,,structural_absence
+2025-09,ALUM,360,360,1.0,3,0.05,0.08,essentially_complete
+2025-09,T/W FLOW,360,356,0.9888888888888889,45,17.5,49.6,essentially_complete
+2025-09,18ML LEVEL,360,0,0.0,0,,,structural_absence
+2025-09,18ML FLOW,360,0,0.0,0,,,structural_absence
+2025-09,R/W PUMP DUTY,360,265,0.7361111111111112,4,1.0,2.0,sporadic_missing
+2025-09,T/W PUMP DUTY,360,360,1.0,9,2.0,244.0,essentially_complete
+2025-09,REMARKS,360,0,0.0,0,,,structural_absence
+2025-10,RIVER LEVEL,372,366,0.9838709677419355,185,3.37,8.76,essentially_complete
+2025-10,R/W FLOW,372,372,1.0,51,49.9,59.4,essentially_complete
+2025-10,R/W NTU,372,372,1.0,68,3.0,156.0,essentially_complete
+2025-10,R/W CLR,372,372,1.0,166,61.0,975.0,essentially_complete
+2025-10,R/W PH,372,372,1.0,1,7.0,7.0,essentially_complete
+2025-10,FILT. NTU,372,372,1.0,52,0.03,3.23,essentially_complete
+2025-10,C/W WELL LEVEL,372,372,1.0,70,2.74,3.98,essentially_complete
+2025-10,PH,372,372,1.0,3,7.0,7.7,essentially_complete
+2025-10,NTU,372,372,1.0,65,0.1,1.75,essentially_complete
+2025-10,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2025-10,CL2,372,368,0.989247311827957,21,0.51,3.4,essentially_complete
+2025-10,F/RIDE,372,20,0.053763440860215055,2,0.01,0.5,high_missing_or_partial_collection
+2025-10,ALUM,372,372,1.0,2,0.05,0.06,essentially_complete
+2025-10,T/W FLOW,372,372,1.0,27,46.1,50.2,essentially_complete
+2025-10,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-10,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-10,R/W PUMP DUTY,372,372,1.0,2,1.0,2.0,essentially_complete
+2025-10,T/W PUMP DUTY,372,372,1.0,4,,,essentially_complete
+2025-10,REMARKS,372,0,0.0,0,,,structural_absence
+2025-11,RIVER LEVEL,360,359,0.9972222222222222,247,2.65,8.07,essentially_complete
+2025-11,R/W FLOW,360,359,0.9972222222222222,62,48.4,63.4,essentially_complete
+2025-11,R/W NTU,360,360,1.0,69,8.0,130.0,essentially_complete
+2025-11,R/W CLR,360,360,1.0,202,80.0,1135.0,essentially_complete
+2025-11,R/W PH,360,360,1.0,1,7.0,7.0,essentially_complete
+2025-11,FILT. NTU,360,360,1.0,7,0.03,0.1,essentially_complete
+2025-11,C/W WELL LEVEL,360,360,1.0,46,2.6,3.91,essentially_complete
+2025-11,PH,360,360,1.0,2,7.0,7.3,essentially_complete
+2025-11,NTU,360,360,1.0,74,0.15,1.04,essentially_complete
+2025-11,CLR,360,360,1.0,1,5.0,5.0,essentially_complete
+2025-11,CL2,360,357,0.9916666666666667,14,1.0,2.5,essentially_complete
+2025-11,F/RIDE,360,360,1.0,15,0.01,100.0,essentially_complete
+2025-11,ALUM,360,360,1.0,2,0.05,0.06,essentially_complete
+2025-11,T/W FLOW,360,359,0.9972222222222222,53,37.0,55.6,essentially_complete
+2025-11,18ML LEVEL,360,0,0.0,0,,,structural_absence
+2025-11,18ML FLOW,360,0,0.0,0,,,structural_absence
+2025-11,R/W PUMP DUTY,360,360,1.0,6,1.0,2.0,essentially_complete
+2025-11,T/W PUMP DUTY,360,360,1.0,13,,,essentially_complete
+2025-11,REMARKS,360,0,0.0,0,,,structural_absence
+2025-12,RIVER LEVEL,372,371,0.9973118279569892,216,2.31,7.76,essentially_complete
+2025-12,R/W FLOW,372,371,0.9973118279569892,80,46.1,55.4,essentially_complete
+2025-12,R/W NTU,372,372,1.0,175,7.0,456.0,essentially_complete
+2025-12,R/W CLR,372,372,1.0,210,96.0,4056.0,essentially_complete
+2025-12,R/W PH,372,372,1.0,1,7.0,7.0,essentially_complete
+2025-12,FILT. NTU,372,372,1.0,83,0.03,6.5,essentially_complete
+2025-12,C/W WELL LEVEL,372,372,1.0,51,3.2,3.88,essentially_complete
+2025-12,PH,372,372,1.0,1,7.3,7.3,essentially_complete
+2025-12,NTU,372,372,1.0,85,0.18,2.13,essentially_complete
+2025-12,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2025-12,CL2,372,309,0.8306451612903226,19,0.47,3.4,sporadic_missing
+2025-12,F/RIDE,372,360,0.967741935483871,2,0.01,0.21,sporadic_missing
+2025-12,ALUM,372,372,1.0,2,0.05,0.06,essentially_complete
+2025-12,T/W FLOW,372,371,0.9973118279569892,57,43.0,52.6,essentially_complete
+2025-12,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2025-12,18ML FLOW,372,0,0.0,0,,,structural_absence
+2025-12,R/W PUMP DUTY,372,372,1.0,2,1.0,2.0,essentially_complete
+2025-12,T/W PUMP DUTY,372,372,1.0,8,,,essentially_complete
+2025-12,REMARKS,372,30,0.08064516129032258,23,,,high_missing_or_partial_collection
+2026-01,RIVER LEVEL,372,360,0.967741935483871,259,3.36,10.41,sporadic_missing
+2026-01,R/W FLOW,372,372,1.0,40,47.3,52.3,essentially_complete
+2026-01,R/W NTU,372,372,1.0,107,1.0,222.0,essentially_complete
+2026-01,R/W CLR,372,372,1.0,173,31.0,7612.0,essentially_complete
+2026-01,R/W PH,372,372,1.0,1,7.0,7.0,essentially_complete
+2026-01,FILT. NTU,372,372,1.0,42,0.02,3.19,essentially_complete
+2026-01,C/W WELL LEVEL,372,372,1.0,46,3.09,3.88,essentially_complete
+2026-01,PH,372,372,1.0,2,7.0,7.3,essentially_complete
+2026-01,NTU,372,372,1.0,48,0.15,2.15,essentially_complete
+2026-01,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2026-01,CL2,372,372,1.0,14,0.9,2.2,essentially_complete
+2026-01,F/RIDE,372,372,1.0,1,0.01,0.01,essentially_complete
+2026-01,ALUM,372,372,1.0,3,0.05,0.08,essentially_complete
+2026-01,T/W FLOW,372,367,0.9865591397849462,22,44.2,47.3,essentially_complete
+2026-01,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2026-01,18ML FLOW,372,0,0.0,0,,,structural_absence
+2026-01,R/W PUMP DUTY,372,369,0.9919354838709677,2,1.0,2.0,essentially_complete
+2026-01,T/W PUMP DUTY,372,369,0.9919354838709677,4,,,essentially_complete
+2026-01,REMARKS,372,0,0.0,0,,,structural_absence
+2026-02,RIVER LEVEL,336,335,0.9970238095238095,179,3.17,9.55,essentially_complete
+2026-02,R/W FLOW,336,334,0.9940476190476191,44,48.3,53.5,essentially_complete
+2026-02,R/W NTU,336,336,1.0,62,6.0,176.0,essentially_complete
+2026-02,R/W CLR,336,336,1.0,130,60.0,2263.0,essentially_complete
+2026-02,R/W PH,336,336,1.0,1,7.0,7.0,essentially_complete
+2026-02,FILT. NTU,336,336,1.0,32,0.04,2.37,essentially_complete
+2026-02,C/W WELL LEVEL,336,336,1.0,50,2.75,3.94,essentially_complete
+2026-02,PH,336,336,1.0,2,7.0,7.3,essentially_complete
+2026-02,NTU,336,0,0.0,0,,,structural_absence
+2026-02,CLR,336,336,1.0,1,5.0,5.0,essentially_complete
+2026-02,CL2,336,325,0.9672619047619048,16,1.0,2.5,sporadic_missing
+2026-02,F/RIDE,336,216,0.6428571428571429,1,0.01,0.01,sporadic_missing
+2026-02,ALUM,336,336,1.0,2,0.05,0.06,essentially_complete
+2026-02,T/W FLOW,336,336,1.0,37,41.4,48.0,essentially_complete
+2026-02,18ML LEVEL,336,0,0.0,0,,,structural_absence
+2026-02,18ML FLOW,336,0,0.0,0,,,structural_absence
+2026-02,R/W PUMP DUTY,336,336,1.0,2,1.0,2.0,essentially_complete
+2026-02,T/W PUMP DUTY,336,336,1.0,2,,,essentially_complete
+2026-02,REMARKS,336,0,0.0,0,,,structural_absence
+2026-03,RIVER LEVEL,372,370,0.9946236559139785,174,3.03,6.55,essentially_complete
+2026-03,R/W FLOW,372,372,1.0,64,48.8,57.7,essentially_complete
+2026-03,R/W NTU,372,372,1.0,34,5.0,41.0,essentially_complete
+2026-03,R/W CLR,372,372,1.0,111,60.0,420.0,essentially_complete
+2026-03,R/W PH,372,372,1.0,1,7.0,7.0,essentially_complete
+2026-03,FILT. NTU,372,372,1.0,24,0.03,2.52,essentially_complete
+2026-03,C/W WELL LEVEL,372,371,0.9973118279569892,47,1.34,3.894,essentially_complete
+2026-03,PH,372,372,1.0,1,7.3,7.3,essentially_complete
+2026-03,NTU,372,372,1.0,60,0.16,1.55,essentially_complete
+2026-03,CLR,372,372,1.0,1,5.0,5.0,essentially_complete
+2026-03,CL2,372,372,1.0,12,1.0,2.1,essentially_complete
+2026-03,F/RIDE,372,0,0.0,0,,,structural_absence
+2026-03,ALUM,372,372,1.0,3,0.05,0.08,essentially_complete
+2026-03,T/W FLOW,372,371,0.9973118279569892,28,36.1,49.8,essentially_complete
+2026-03,18ML LEVEL,372,0,0.0,0,,,structural_absence
+2026-03,18ML FLOW,372,0,0.0,0,,,structural_absence
+2026-03,R/W PUMP DUTY,372,372,1.0,2,1.0,2.0,essentially_complete
+2026-03,T/W PUMP DUTY,372,372,1.0,4,,,essentially_complete
+2026-03,REMARKS,372,0,0.0,0,,,structural_absence
