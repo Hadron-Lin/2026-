@@ -1,0 +1,42 @@
+{
+  "ar_order": 4,
+  "selection_threshold": 0.6,
+  "base_selected": [
+    "R_W_FLOW__lag1",
+    "R_W_FLOW__lag5",
+    "R_W_FLOW__lag6",
+    "R_W_NTU__lag0",
+    "R_W_NTU__lag1"
+  ],
+  "extended_selected": [
+    "ALUM__lag1",
+    "R_W_FLOW__lag6",
+    "R_W_NTU__lag0",
+    "R_W_NTU__lag1",
+    "R_W_PH__lag4"
+  ],
+  "ljung_box": [
+    {
+      "lag": 6,
+      "lb_stat": 24.87819277101568,
+      "lb_pvalue": 0.00035964762491192954
+    },
+    {
+      "lag": 12,
+      "lb_stat": 74.1428755127224,
+      "lb_pvalue": 5.3339148115516166e-11
+    }
+  ],
+  "armax_candidate": [
+    {
+      "candidate": "ARMAX(p,0,1)",
+      "selected_AR_order": 4,
+      "N": 372,
+      "MAE": 0.13016615866433948,
+      "RMSE": 0.31000163996873636,
+      "R2": -0.054489122858084826,
+      "AIC": 1430.9018558001874,
+      "BIC": 1531.3943641225644
+    }
+  ]
+}
