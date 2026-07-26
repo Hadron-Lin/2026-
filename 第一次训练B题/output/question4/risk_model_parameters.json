@@ -1,18 +1,18 @@
 {
   "entropy_weights": {
     "severe": {
-      "A_d": 0.4917717108520847,
-      "Ā_d": 0.5082282891479153
+      "A_d": 0.4999565353568965,
+      "Ā_d": 0.5000434646431036
     },
     "duration": {
-      "D_d": 0.49644179734115546,
-      "L_d": 0.5035582026588445
+      "D_d": 0.49734574285830513,
+      "L_d": 0.5026542571416949
     }
   },
   "S_bounds": [
-    0.14657169876442191,
-    0.31056421855667216,
-    0.8500168066004306
+    0.1469244786733529,
+    0.30992702664022687,
+    0.8488970389358015
   ],
   "P_bounds": [
     0.2409255335690419,
@@ -23,5 +23,102 @@
     "A_d": 6.738999999999994,
     "L_d": 24.0
   },
-  "eta": 0.5
+  "eta": 0.5,
+  "scaling_params": {
+    "A_d": {
+      "lower": 0.1153140320998038,
+      "upper": 2.0388040633875164,
+      "span": 1.9234900312877126
+    },
+    "Ā_d": {
+      "lower": 0.07780505980592942,
+      "upper": 1.6795640315619673,
+      "span": 1.6017589717560379
+    },
+    "D_d": {
+      "lower": 1.0986122886681098,
+      "upper": 3.2188758248682006,
+      "span": 2.120263536200091
+    },
+    "L_d": {
+      "lower": 1.0986122886681098,
+      "upper": 3.2188758248682006,
+      "span": 2.120263536200091
+    }
+  },
+  "stability_check": [
+    {
+      "left_out_month": 1,
+      "train_samples": 33,
+      "test_samples": 32,
+      "matches": 31,
+      "total": 32,
+      "stability_rate": 0.96875
+    },
+    {
+      "left_out_month": 2,
+      "train_samples": 31,
+      "test_samples": 28,
+      "matches": 27,
+      "total": 28,
+      "stability_rate": 0.9642857142857143
+    },
+    {
+      "left_out_month": 3,
+      "train_samples": 33,
+      "test_samples": 31,
+      "matches": 29,
+      "total": 31,
+      "stability_rate": 0.9354838709677419
+    },
+    {
+      "left_out_month": 4,
+      "train_samples": 30,
+      "test_samples": 30,
+      "matches": 29,
+      "total": 30,
+      "stability_rate": 0.9666666666666667
+    },
+    {
+      "left_out_month": 8,
+      "train_samples": 32,
+      "test_samples": 31,
+      "matches": 29,
+      "total": 31,
+      "stability_rate": 0.9354838709677419
+    },
+    {
+      "left_out_month": 9,
+      "train_samples": 27,
+      "test_samples": 30,
+      "matches": 30,
+      "total": 30,
+      "stability_rate": 1.0
+    },
+    {
+      "left_out_month": 10,
+      "train_samples": 32,
+      "test_samples": 31,
+      "matches": 29,
+      "total": 31,
+      "stability_rate": 0.9354838709677419
+    },
+    {
+      "left_out_month": 11,
+      "train_samples": 34,
+      "test_samples": 30,
+      "matches": 29,
+      "total": 30,
+      "stability_rate": 0.9666666666666667
+    },
+    {
+      "left_out_month": 12,
+      "train_samples": 28,
+      "test_samples": 31,
+      "matches": 28,
+      "total": 31,
+      "stability_rate": 0.9032258064516129
+    }
+  ],
+  "monotonicity_passed": true
 }
